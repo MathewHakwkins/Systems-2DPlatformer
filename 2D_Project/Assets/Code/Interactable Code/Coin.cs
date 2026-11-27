@@ -10,6 +10,12 @@ public class Coin : MonoBehaviour
         {
             GameManager.Instance.UpdateScore(Value);
 
+            UISCoreCode UpdateThis = collision.transform.GetComponent<UISCoreCode>();
+            if (UpdateThis != null)
+            {
+                UpdateThis.UpdateScore();
+            }
+
             Destroy(gameObject);
         }
     }

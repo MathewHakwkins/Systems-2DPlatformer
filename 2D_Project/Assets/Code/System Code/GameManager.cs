@@ -22,6 +22,11 @@ public class GameManager : MonoBehaviour
         SavePoint = CheckpointPosition;
         SaveScore = Score;
     }
+
+    public void ResetRespawn()
+    {
+        SavePoint = BaseStart;
+    }
     public void ResetGame()
     {
         SavePoint = BaseStart;
