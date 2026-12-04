@@ -52,7 +52,10 @@ public class GameManager : MonoBehaviour
         Application.Quit();
     }
 
-
+    public void SetPlayer(PlayerStats PlayerInput)
+    {
+        Player = PlayerInput;
+    }
 
     //Private functions
     private void Awake()

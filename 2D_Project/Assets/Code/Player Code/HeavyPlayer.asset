@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: HeavyPlayer
   m_EditorClassIdentifier: Assembly-CSharp::PlayerStats
   Health: 1
-  JumpStrength: 20
+  JumpStrength: 10
   Speed: 20
