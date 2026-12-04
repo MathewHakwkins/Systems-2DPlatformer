@@ -8,6 +8,7 @@ public class GameManager : MonoBehaviour
     public static GameManager Instance { get { return _instance; } }
     public int Score = 0;
     public Vector2 SavePoint;
+    public PlayerStats Player;
 
 
     //Private Verables
