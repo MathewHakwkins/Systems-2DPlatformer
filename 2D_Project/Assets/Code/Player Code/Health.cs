@@ -8,6 +8,7 @@ public class Health : MonoBehaviour
     private int HealthNumber;
     public Rigidbody2D rb;
     public CapsuleCollider2D collider;
+    private Vector2 moveInput;
 
     private void Start()
     {
@@ -27,9 +28,9 @@ public class Health : MonoBehaviour
         rb.linearVelocityY = PlayerStats.JumpStrength/2;
     }
 
-    private void OnMove()
+    private void OnMove(InputValue value)
     {
-        rb.linearVelocityX = (PlayerStats.Speed/2);
+        moveInput = value.Get<Vector2>();
     }
 
     public void DamageHealth(int Damage)
